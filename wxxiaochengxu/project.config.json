@@ -1,0 +1,22 @@
+{
+  "description": "地牢闯关小游戏",
+  "compileType": "game",
+  "libVersion": "3.15.2",
+  "appid": "wxcc7713a9a65f2f09",
+  "projectname": "dungeon-rpg",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "minified": true,
+    "postcss": false,
+    "minifyWXSS": false,
+    "minifyWXML": false,
+    "autoAudits": false
+  },
+  "condition": {},
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "editorSetting": {}
+}
